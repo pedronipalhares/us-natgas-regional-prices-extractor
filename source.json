@@ -1,0 +1,32 @@
+{
+  "name": "US · Natural gas regional prices",
+  "hosts": [
+    "api.economicdata.alberta.ca",
+    "api.eia.gov",
+    "www.eia.gov"
+  ],
+  "credentials": [
+    "EIA_API_KEY"
+  ],
+  "steps": [
+    {
+      "name": "us_natgas_regional_prices",
+      "args": [],
+      "env": {},
+      "credentials": [
+        "EIA_API_KEY"
+      ],
+      "outputs": {
+        "datasets": [
+          "US_NATGAS_HENRY_HUB_SPOT_DAILY.csv",
+          "US_NATGAS_REGIONAL_PRICES.csv"
+        ],
+        "assets": []
+      },
+      "required": [
+        "US_NATGAS_HENRY_HUB_SPOT_DAILY.csv",
+        "US_NATGAS_REGIONAL_PRICES.csv"
+      ]
+    }
+  ]
+}
